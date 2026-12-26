@@ -12,6 +12,8 @@
   <a href="https://humanhours.dev/docs/mcp">MCP docs</a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-triadgit-humanhours-mcp-da0ae16b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-triadgit-humanhours-mcp-da0ae16b)
+
 Track agent ROI and enrich companies straight from any MCP client. HumanHours is a
 remote, hosted MCP server: connect once with your HumanHours account and your agents
 can log task events, read what they saved, and pull real labour-cost data for any company.
